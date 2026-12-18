@@ -1,4 +1,4 @@
-#VESC Diagnostic Board Firmware
+# VESC Diagnostic Board Firmware
 
 `main.c` is the application for an STM32CubeMX/HAL project. It receives VESC status frames over CAN, samples the IMU and thermistors, and logs everything to a CSV file on the SD card.
 
