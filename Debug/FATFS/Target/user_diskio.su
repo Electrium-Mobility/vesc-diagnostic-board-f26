@@ -1,0 +1,5 @@
+../FATFS/Target/user_diskio.c:87:9:USER_initialize	16	static
+../FATFS/Target/user_diskio.c:102:9:USER_status	16	static
+../FATFS/Target/user_diskio.c:120:9:USER_read	32	static
+../FATFS/Target/user_diskio.c:145:9:USER_write	32	static
+../FATFS/Target/user_diskio.c:170:9:USER_ioctl	24	static
